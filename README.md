@@ -1,116 +1,21 @@
-# Hey, I'm Amit Yadav 
+# 💫 About Me:
+Applied AI Engineer | LLM Systems | Voice AI | Python Backend<br>I build practical AI systems that combine LLMs, agent architectures, real-time voice interfaces, and reliable backend infrastructure.<br><br>My focus is on moving beyond simple AI integrations — designing systems that are measurable, reliable, and useful in real-world applications.<br><br>Interested in Applied AI, Generative AI, and Agent Engineering<br>Exploring LLM evaluation, agent architectures, RAG, and context engineering<br>Experience building real-time voice AI systems with LiveKit<br>Backend interests: Python, FastAPI, Redis, PostgreSQL<br>Open to AI Engineering opportunities across India
 
-### Applied AI Engineer | LLM Systems | Voice AI | Python Backend
 
-I build practical AI systems that combine LLMs, agent architectures, real-time voice interfaces, and reliable backend infrastructure.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amit-yadav-2a9627313) 
 
-My focus is on moving beyond simple AI integrations — designing systems that are measurable, reliable, and useful in real-world applications.
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FFFFFF?&style=for-the-badge&logo=opentelemetry&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AYadav06&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AYadav06&theme=gruvbox&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AYadav06&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-- Interested in **Applied AI, Generative AI, and Agent Engineering**
-- Exploring **LLM evaluation, agent architectures, RAG, and context engineering**
--  Experience building real-time voice AI systems with **LiveKit**
-- Backend interests: **Python, FastAPI, Redis, PostgreSQL**
-- Open to AI Engineering opportunities across India
-
----
-
-## 🚀 Featured Projects
-
-### 1. Agent Arena
-**Agent Architecture & Evaluation Studio**
-
-An experimental platform for exploring and comparing different LLM agent architectures.
-
-- Compared ReAct and Plan-and-Execute approaches.
-- Built tool-enabled agents with web search, code execution, calculator, and weather capabilities.
-- Implemented agent execution telemetry and benchmarking.
-- Explored token efficiency and execution performance.
-
-`Python` `LangGraph` `Pydantic` `OpenRouter` `Streamlit`
-
-### 2. NyayaDocs
-**Legal Document Retrieval-Augmented Generation**
-
-A RAG application designed to retrieve and answer questions from Indian Supreme Court judgments.
-
-- Built document ingestion and processing pipelines.
-- Used Docling for document extraction.
-- Implemented vector retrieval using Qdrant.
-- Generated source-grounded answers with citations.
-
-`Python` `FastAPI` `LlamaIndex` `Qdrant` `Gemini`
-
-### 3. PulseAI
-**AI-Powered Chat Application**
-
-A full-stack AI chat platform with streaming responses and integrated billing.
-
-- Implemented real-time response streaming using SSE.
-- Integrated Gemini-powered conversations.
-- Built credit-based usage and payment workflows.
-- Deployed backend infrastructure with Docker and AWS.
-
-`TypeScript` `React` `Node.js` `MongoDB` `Gemini` `AWS`
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=AYadav06&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
+[![](https://komarev.com/ghpvc/?username=AYadav06&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## Professional Experience
-
-**AI Engineer Intern — BLD**
-
-*October 2026 – December 2026*
-
-Worked on real-time voice AI and campaign analytics systems.
-
-- Contributed to a LiveKit-based voice agent integrating STT, LLM, and TTS providers.
-- Evaluated multiple AI providers for speech accuracy and latency.
-- Implemented tool calling, voicemail detection, and call outcome classification.
-- Worked on Redis/BullMQ-based background processing and campaign scheduling.
-- Built reliable webhook workflows for delivering call transcripts and usage data.
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-Python · TypeScript · JavaScript · SQL
-
-**AI & LLM Engineering**
-
-LLM APIs · RAG · LangGraph · LlamaIndex · Agent Workflows · Tool Calling · Embeddings · LLM Evaluation
-
-**Voice AI**
-
-LiveKit · Speech-to-Text · Text-to-Speech · Real-time Audio Pipelines
-
-**Backend & Databases**
-
-FastAPI · Node.js · Express · PostgreSQL · MongoDB · Redis · Qdrant
-
-**Infrastructure & Tools**
-
-Docker · AWS · GitHub Actions · Linux · Git
-
----
-
-## 📚 Current Learning Focus
-
-- Production-grade LLM evaluation and observability
-- Reliable agent execution and tool orchestration
-- RAG retrieval quality and optimization
-- Real-time voice agent latency and interruption handling
-- Distributed systems and asynchronous backend architecture
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in connecting with engineers, founders, and teams building AI-powered products.
-
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/amit-yadav-2a9627313)
-- **GitHub:** [@AYadav06](https://github.com/AYadav06)
-
-*Building intelligent systems, one experiment at a time.*
-
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
